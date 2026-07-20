@@ -102,7 +102,7 @@ While building this project, I practiced:
 
 ## 👨‍💻 Author
 
-**Nikhil Vyahut**
+**Nikhil Raj**
 
 I'm learning Python, C, MySQL, and Data Structures & Algorithms, and I'm building beginner-friendly projects to improve my programming skills.
 
